@@ -1,0 +1,13 @@
+name: shared_utils
+description: Shared formatters, validators, and helpers for RideSeat Flutter applications.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  intl: ^0.20.2
+
+dev_dependencies:
+  test: ^1.25.0

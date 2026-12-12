@@ -1,0 +1,26 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+
+# Flutter / Dart / Android / Gradle
+.dart_tool/
+.packages
+build/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/local.properties
+**/android/**/gradlew*
+.idea/
+.vscode/
+*.iml
+*.apk
+*.aab
