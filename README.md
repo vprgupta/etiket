@@ -35,6 +35,17 @@ rideseat/
 
 ---
 
+## Visual Guidelines & Live App Preview
+
+<p align="center">
+  <img src="docs/images/home_screen.png" alt="ETIKET Home Screen — Warm Beige & Soft Coral UI" width="320" />
+</p>
+
+- **Hero & Live Coach Lane:** Animated **ALPINE** and **HIMALAYAN** coaches with real-time `From ↔ To` LED & milestone sync (`CHT ↔ LMB`), passenger boarding, and weightless road wash.
+- **Search Card & Departures:** Cream White `#FFFCF8` surfaces with `#E6DDD4` borders, Pale Aqua `#E4F3F0` swap/selection states, and compact `ExploreCoachCard` previews.
+
+---
+
 ## Passenger App (`apps/passenger_app` — ETIKET)
 
 ### Design System & Color Palette
